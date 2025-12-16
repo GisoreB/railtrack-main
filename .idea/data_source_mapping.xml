@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/.idea/queries/Query.sql" value="2fcdfac9-adff-46a1-8834-552a6772a552" />
+    <file url="file://$PROJECT_DIR$/supabase.sql" value="2fcdfac9-adff-46a1-8834-552a6772a552" />
+  </component>
+</project>
